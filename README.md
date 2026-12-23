@@ -6,10 +6,10 @@
 
 <a href="https://github.com/pantropic/Tesamark"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tesamark-day.svg"><img src="assets/tesamark.svg" width="100%" alt="Tesamark: documents to verified Markdown"></picture></a>
 
-<a href="https://github.com/pantropic/BlinkMe"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blinkme-day.svg"><img src="assets/blinkme.svg" width="100%" alt="BlinkMe: strip hidden photo details"></picture></a>
+<a href="https://github.com/pantropic/BlinkMe"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blinkme-day.svg"><img src="assets/blinkme.svg" width="100%" alt="BlinkMe: experimental face cloaking against recognition"></picture></a>
 
 <a href="https://github.com/pantropic/App-to-Apk"><picture><source media="(prefers-color-scheme: light)" srcset="assets/parcel-day.svg"><img src="assets/parcel.svg" width="100%" alt="Parcel: offline Android package toolkit"></picture></a>
 
-<a href="https://github.com/pantropic/Cablehop"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cablehop-day.svg"><img src="assets/cablehop.svg" width="100%" alt="Cablehop: files between Android and Mac"></picture></a>
+<a href="https://github.com/pantropic/Cablehop"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cablehop-day.svg"><img src="assets/cablehop.svg" width="100%" alt="Cablehop: files between Android and Mac, live screen mirroring coming soon"></picture></a>
 
 <a href="mailto:akkshay68@proton.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/end-day.svg"><img src="assets/end.svg" width="100%" alt="The end? Email akkshay68@proton.me with a boring chore."></picture></a>
