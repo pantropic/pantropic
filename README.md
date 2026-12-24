@@ -4,7 +4,7 @@
 
 <a href="https://github.com/pantropic/carryover"><picture><source media="(prefers-color-scheme: light)" srcset="assets/carryover-day.svg"><img src="assets/carryover.svg" width="100%" alt="CarryOver: move a long AI chat into a new one"></picture></a>
 
-<a href="https://github.com/pantropic/RemindMe"><picture><source media="(prefers-color-scheme: light)" srcset="assets/remindme-day.svg"><img src="assets/remindme.svg" width="100%" alt="Remind Me!: reminders that ring like alarms and lockable notes"></picture></a>
+<a href="https://github.com/pantropic/RemindMe"><picture><source media="(prefers-color-scheme: light)" srcset="assets/remindme-day.svg"><img src="assets/remindme.svg" width="100%" alt="Remind Me!: reminders that ring like alarms, locked notes and encrypted sync"></picture></a>
 
 <a href="https://github.com/pantropic/Tesamark"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tesamark-day.svg"><img src="assets/tesamark.svg" width="100%" alt="Tesamark: documents to verified Markdown"></picture></a>
 
