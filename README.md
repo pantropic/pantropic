@@ -20,6 +20,4 @@
 
 <a href="https://github.com/pantropic/KTM-Nav-GEN3"><picture><source media="(prefers-color-scheme: light)" srcset="assets/navigator-day.svg"><img src="assets/navigator.svg" width="100%" alt="Navigator Gen3: turn-by-turn on KTM and Husqvarna Gen-3 dashboards, an unofficial fork of Pavanayi1's project"></picture></a>
 
-<a href="https://github.com/pantropic/noop"><picture><source media="(prefers-color-scheme: light)" srcset="assets/noop-day.svg"><img src="assets/noop.svg" width="100%" alt="NOOP: offline WHOOP companion for Android, a fork of ryanbr/noop"></picture></a>
-
 <a href="mailto:akkshay68@proton.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/end-day.svg"><img src="assets/end.svg" width="100%" alt="The end? Email akkshay68@proton.me with a boring chore."></picture></a>
