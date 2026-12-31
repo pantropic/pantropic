@@ -14,4 +14,12 @@
 
 <a href="https://github.com/pantropic/Cablehop"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cablehop-day.svg"><img src="assets/cablehop.svg" width="100%" alt="Cablehop: files between Android and Mac, live screen mirroring coming soon"></picture></a>
 
+<a href="https://github.com/pantropic/Fuelmax"><picture><source media="(prefers-color-scheme: light)" srcset="assets/fuelmax-day.svg"><img src="assets/fuelmax.svg" width="100%" alt="Fuelmax: fuel and running-cost tracker for motorcycles and cars"></picture></a>
+
+<a href="https://github.com/pantropic/tessera"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tessera-day.svg"><img src="assets/tessera.svg" width="100%" alt="Tessera: an Android launcher built from live tiles, a fork of Tessera by ax4w"></picture></a>
+
+<a href="https://github.com/pantropic/KTM-Nav-GEN3"><picture><source media="(prefers-color-scheme: light)" srcset="assets/navigator-day.svg"><img src="assets/navigator.svg" width="100%" alt="Navigator Gen3: turn-by-turn on KTM and Husqvarna Gen-3 dashboards, an unofficial fork of Pavanayi1's project"></picture></a>
+
+<a href="https://github.com/pantropic/noop"><picture><source media="(prefers-color-scheme: light)" srcset="assets/noop-day.svg"><img src="assets/noop.svg" width="100%" alt="NOOP: offline WHOOP companion for Android, a fork of ryanbr/noop"></picture></a>
+
 <a href="mailto:akkshay68@proton.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/end-day.svg"><img src="assets/end.svg" width="100%" alt="The end? Email akkshay68@proton.me with a boring chore."></picture></a>
